@@ -1,0 +1,22 @@
+services:
+  subconverter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        THREADS: "4"      # 编译并行线程数，按 CPU 核心数调整
+        TZ: "Asia/Shanghai"
+    image: subconverter:latest
+    container_name: subconverter
+    ports:
+      - "${PORT:-25500}:25500"
+    volumes:
+      # 挂载整个 base/ 目录，配置修改后无需重建镜像
+      - ./base:/base
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:25500/version || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

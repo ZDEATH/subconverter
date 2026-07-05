@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(mkdir -p \"E:/workspace/subconverter/base/rules/Loyalsoldier\")",
+      "Bash(curl -fsSL __TRACKED_VAR__/__TRACKED_VAR__ -o __TRACKED_VAR__/__TRACKED_VAR__)"
+    ]
+  }
+}

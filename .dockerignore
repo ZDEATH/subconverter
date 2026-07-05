@@ -1,0 +1,25 @@
+# Compiled artifacts — prevent local build from polluting the Docker context
+subconverter
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.o
+*.a
+
+# Version control
+.git
+
+# Docker
+.dockerignore
+docker-compose*.yml
+
+# CI/CD
+.github
+.travis.yml
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo

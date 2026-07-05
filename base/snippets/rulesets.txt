@@ -3,6 +3,7 @@
 🎯 全球直连,rules/DivineEngine/Surge/Ruleset/Unbreak.list
 🛑 全球拦截,rules/NobyDa/Surge/AdRule.list
 🛑 全球拦截,rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list
+🛑 全球拦截,clash-domain:rules/Loyalsoldier/reject.txt
 ;🎥 NETFLIX,rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list
 🌍 国外媒体,rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list
 🌏 国内媒体,rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list
@@ -12,9 +13,21 @@
 🌏 国内媒体,rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list
 🌏 国内媒体,rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list
 📲 电报信息,rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list
+📲 电报信息,clash-ipcidr:rules/Loyalsoldier/telegramcidr.txt
 🔰 节点选择,rules/DivineEngine/Surge/Ruleset/Global.list
+🔰 节点选择,clash-domain:rules/Loyalsoldier/proxy.txt
+🔰 节点选择,clash-domain:rules/Loyalsoldier/gfw.txt
+🔰 节点选择,clash-domain:rules/Loyalsoldier/tld-not-cn.txt
+;🔰 节点选择,clash-domain:rules/Loyalsoldier/google.txt
 🍎 苹果服务,rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list
+🍎 苹果服务,clash-domain:rules/Loyalsoldier/apple.txt
+🍎 苹果服务,clash-domain:rules/Loyalsoldier/icloud.txt
 🎯 全球直连,rules/DivineEngine/Surge/Ruleset/China.list
+🎯 全球直连,clash-domain:rules/Loyalsoldier/direct.txt
+🎯 全球直连,clash-domain:rules/Loyalsoldier/private.txt
+🎯 全球直连,clash-classic:rules/Loyalsoldier/applications.txt
+🎯 全球直连,clash-ipcidr:rules/Loyalsoldier/lancidr.txt
+🎯 全球直连,clash-ipcidr:rules/Loyalsoldier/cncidr.txt
 🎯 全球直连,rules/NobyDa/Surge/Download.list
 🎯 全球直连,[]GEOIP,CN
 🐟 漏网之鱼,[]FINAL
